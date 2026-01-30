@@ -1,0 +1,23 @@
+{
+  "name": "jamb-cbt-backend",
+  "version": "1.0.0",
+  "description": "JAMB CBT backend with Firestore, Typesense, Algolia and AI solving",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node app.js seed",
+    "sync:typesense": "node app.js sync:typesense",
+    "sync:algolia": "node app.js sync:algolia"
+  },
+  "dependencies": {
+    "algoliasearch": "^4.22.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "node-fetch": "^2.6.7",
+    "typesense": "^1.8.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
